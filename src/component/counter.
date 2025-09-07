@@ -2,5 +2,5 @@ git init
 git add .
 git commit -m "Initial Vite project"
 git branch -M main
-git remote add origin https://github.com/iqrahabib/my-vite-app.git
+git remote add origin https://github.com/iqraghori/my-vite-app.git
 git push -u origin main
